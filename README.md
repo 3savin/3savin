@@ -1,5 +1,3 @@
-- 👋 Hi, I’m @3savin
-- 🌱 I’m currently learning everything
 
 
 <!---
